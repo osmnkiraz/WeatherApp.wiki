@@ -1,0 +1,1 @@
+![alt text](http://url/to/collage1.png)
